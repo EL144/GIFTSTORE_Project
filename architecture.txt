@@ -1,0 +1,12 @@
+lib/
+├── main.dart
+├── theme/app_theme.dart
+├── models/
+│   ├── product.dart
+│   └── cart_item.dart          
+├── widgets/card_product.dart
+└── screens/
+    ├── catalog_screen.dart
+    ├── product_detail_screen.dart
+    └── cart_screen.dart        
+assets/images/
